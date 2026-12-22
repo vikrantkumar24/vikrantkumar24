@@ -1,4 +1,4 @@
-<!-- Upload this entire folder's files (README.md + all 4 .svg files) to: https://github.com/vikrantkumar24/vikrantkumar24 -->
+<!-- Upload this entire folder's files (README.md + all 5 .svg files) to: https://github.com/vikrantkumar24/vikrantkumar24 -->
 
 <p align="center">
   <img src="./hero-banner.svg" alt="Vikrant Kumar — B.Tech IT at NIT Raipur" width="100%" />
@@ -28,10 +28,10 @@
 
 ---
 
-### 3D Tech Stack Orbit
+### Tech Stack
 
 <p align="center">
-  <img src="./orbit-stack.svg" alt="Vikrant Kumar Tech Stack in 3D Orbit" width="100%" />
+  <img src="./orbit-stack.svg" alt="Vikrant Kumar Tech Stack" width="100%" />
 </p>
 
 - **Languages:** `Python` · `C/C++` · `SQL (MySQL, SQLite)` · `HTML/CSS`
@@ -43,34 +43,9 @@
 
 ### Hackathons & Leadership
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Galactic Problem Solver</strong><br />
-      <em>NASA Space Apps Challenge 2026</em><br />
-      <sub>Nov 14–15, 2026 · Team Parallax Tensor · Raipur, CG</sub><br /><br />
-      Co-developed AeroMed using NASA open-source data — biomarker 3D digital twins, telemetry dashboards, and a deterministic Watch / Act / Escalate alert protocol.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Team Lead · Runtime Terror</strong><br />
-      <em>CodeUtsava 10.0 — Open Innovation</em><br />
-      <sub>Oct 3–4, 2026 · 28-Hour Sprint · NIT Raipur</sub><br /><br />
-      Led the team to ship VacantDesk — a live classroom vacancy tracker with Firestore transaction locks, role-based access, and Gemini timetable parsing.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Technical Domain Member</strong><br />
-      <em>NITRRFIE Incubator · Sep 2026 – Present</em><br /><br />
-      Building full-stack campus software initiatives including the official NIT Raipur Store platform.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Class Representative (Semester 1)</strong><br />
-      <em>NIT Raipur · Aug – Dec 2026</em><br /><br />
-      Liaison between CSE, IT, and Metallurgy students and faculty, coordinating schedules and communications.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./highlights.svg" alt="Hackathons and Leadership Highlights — NASA Space Apps 2026 Galactic Problem Solver, CodeUtsava 10.0 Team Lead, NITRRFIE Technical Domain Member, and Class Representative" width="100%" />
+</p>
 
 ---
 
