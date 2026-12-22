@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="Featured builds ticker">
+  <defs>
+    <clipPath id="mqClip"><rect width="1200" height="54" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#mqClip)">
+    <rect width="1200" height="54" fill="#D4FF3F"/>
+    <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="900" letter-spacing="1.2" fill="#0A0A0A">
+      <text x="0" y="33" xml:space="preserve">NITRRFIE STORE  /  AEROMED  /  VACANTDESK  /  ROBOFEST'26  /  ANIMEXSTREAM  /  NASA SPACE APPS  /  CODEUTSAVA 10.0  /  NITRRFIE STORE  /  AEROMED  /  VACANTDESK  /  ROBOFEST'26  /  ANIMEXSTREAM  /  NASA SPACE APPS  /  CODEUTSAVA 10.0  /  NITRRFIE STORE  /  AEROMED  /  VACANTDESK  /  ROBOFEST'26  /  ANIMEXSTREAM  /  NASA SPACE APPS  /  CODEUTSAVA 10.0  /  NITRRFIE STORE  /  AEROMED  /  VACANTDESK  /  ROBOFEST'26  /  ANIMEXSTREAM  /  NASA SPACE APPS  /  CODEUTSAVA 10.0  /  
+        <animate attributeName="x" from="0" to="-1280" dur="22s" repeatCount="indefinite"/>
+      </text>
+    </g>
+  </g>
+</svg>

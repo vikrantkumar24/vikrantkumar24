@@ -1,0 +1,34 @@
+# Place this file at: .github/workflows/snake.yml inside vikrantkumar24/vikrantkumar24
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate acid-lime contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#0A0A0A&color_dots=#E8E8E2,#D4FF3F,#A6D608,#5F8000,#2A3A00
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#D4FF3F&color_dots=#161616,#2A3A00,#5F8000,#A6D608,#D4FF3F
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
