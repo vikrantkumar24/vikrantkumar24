@@ -20,10 +20,10 @@
 
 | Project | What it is | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Eventalogy International** | Production event-planning SaaS & Partner/Vendor portal (shipped technical SEO, Safe Browsing & GSC fixes, backend security hardening, AI/Stud & Partner QA) | `Next.js` · `Flutter` · `Express` · `Firebase` · `LangGraph` | [Live](https://eventalogy.com) · [PRs](https://github.com/DeepannkarGupta0/Eventalogy/pulls?q=author%3Avikrantkumar24) |
 | **NIT Raipur Store** | Official campus & alumni merchandise platform built inside the **NITRRFIE** incubator (SSE live sync, UPI verification, Clerk RBAC) | `React 19` · `Express` · `SQLite (WAL)` · `Clerk` | [Live](https://nitrrfie-store-new.vercel.app) · [Code](https://github.com/vikrantkumar24/NITRRFIE-STORE-new) |
 | **AeroMed** | Astronaut health monitoring & 3D digital twin built for **NASA Space Apps 2026** (*Team Parallax Tensor*) | `React 19` · `TypeScript` · `Three.js` · `Gemini AI` | [Live](https://aeromed-system.vercel.app) · [Code](https://github.com/vikrantkumar24/AeroMed) |
 | **VacantDesk** | Live classroom vacancy tracker for NIT Raipur shipped in 28h at **CodeUtsava 10.0** (*Team Lead, Runtime Terror*) | `React 19` · `Node.js` · `Firestore` · `Gemini API` | [Live](https://vacant-desk.vercel.app) · [Code](https://github.com/vikrantkumar24/VacantDesk) |
-| **ROBOFEST'26 Portal** | Official portal for ROBOTiX Club's flagship robotics convention | `React 19` · `TypeScript` · `Framer Motion` | [Code](https://github.com/vikrantkumar24/ROBOTiX-Landing-page) |
 | **AnimeXStream** | Live streaming platform that reached **500+ users** (2023) | `Python` · `MySQL` · `IPTV` | [Live](https://animexstream.eu.org) |
 
 ---
