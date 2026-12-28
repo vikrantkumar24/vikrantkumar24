@@ -52,7 +52,7 @@
 ### Live GitHub Telemetry
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vikrantkumar24&show_icons=true&bg_color=0A0A0A&title_color=D4FF3F&icon_color=D4FF3F&text_color=F5F5F0&border_color=282828&hide_border=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=vikrantkumar24&show_icons=true&bg_color=0A0A0A&title_color=D4FF3F&icon_color=D4FF3F&text_color=F5F5F0&border_color=282828&hide_border=false" alt="GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=vikrantkumar24&background=0A0A0A&border=282828&ring=D4FF3F&fire=D4FF3F&currStreakLabel=D4FF3F&sideLabels=F5F5F0&currStreakNum=F5F5F0&sideNums=F5F5F0&dates=9A9A94" alt="GitHub Streak" />
 </p>
 
